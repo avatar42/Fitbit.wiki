@@ -1,0 +1,1 @@
+So far just a straight convert to one reading per row similar to the FitBit export.
