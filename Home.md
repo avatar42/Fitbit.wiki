@@ -6,3 +6,6 @@ I'll be adding new classes to address these issues as time permits.
 What I have so far:
 
 [Fitbit Journal Downloader](https://github.com/avatar42/Fitbit/wiki/Fitbit-Journal-Reader)
+
+[MyNetDiary - Day Parts Report Converter](https://github.com/avatar42/Fitbit/wiki/MyNetDiary---Day-Parts-Report-Converter)
+
