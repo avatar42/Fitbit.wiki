@@ -3,3 +3,6 @@ You can see the mess that lead to me needing to quickly create the Fitbit journa
 
 I'll be adding new classes to address these issues as time permits.
 
+What I have so far:
+
+[Fitbit Journal Downloader](https://github.com/avatar42/Fitbit/wiki/Fitbit-Journal-Reader)
