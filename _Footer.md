@@ -1,0 +1,1 @@
+Check out my [Heath Tracking Device and App Compare](https://docs.google.com/spreadsheets/d/1wgeRARcwO_U1R_LkbeRPJYoGgBFBSb2z3eU-w8y2jnc/view?pli=1#gid=0) to pick the setup that works for you.
