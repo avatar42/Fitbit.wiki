@@ -9,3 +9,5 @@ What I have so far:
 
 [MyNetDiary - Day Parts Report Converter](https://github.com/avatar42/Fitbit/wiki/MyNetDiary---Day-Parts-Report-Converter)
 
+[MyFitnessPal Food Downloader](https://github.com/avatar42/Fitbit/wiki/MyFitnessPal-Food-Downloader)
+
